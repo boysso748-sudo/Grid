@@ -1,0 +1,40 @@
+.penent{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 100px 1fr 100px;
+    grid-template-rows: 80px 300px 80px;
+    gap:5px;
+    grid-template-areas: 
+        /* Full name div */
+        "header header header"
+        "sidebar content1 content2"
+        "sidebar content1 content2"
+        "sidebar fooder fooder"
+        ;
+}
+.child{
+    border: 2px solid white;
+    background-color: rgb(219, 216,9);
+    line-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* Enter name div */
+.Header{
+    grid-area: header;
+}
+.Sidebar{
+    grid-area: sidebar;
+}
+.content1{
+    grid-area: content1;
+}
+.content2{
+    grid-area: content2;
+}
+
+
+.fooder{
+    grid-area: fooder;
+}
